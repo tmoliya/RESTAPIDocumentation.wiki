@@ -2,8 +2,8 @@
 ## Second level heading
 ### Third level heading
 
-1. Numbered list  Many happy returns of the day
-        
+1. Numbered list  
+Added a line break   
 2. Numbered list 
   
 * Unordered list
