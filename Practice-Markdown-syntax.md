@@ -18,4 +18,5 @@ Added a line break
 
 **Bold text**  
 _Italicized text_  
-**Inline link:**To download GitHub Desktop Client, go to [GitHub Desktop](https://desktop.github.com)
+**Inline link:** To download GitHub Desktop Client, go to [GitHub Desktop](https://desktop.github.com)  
+**Display clickable URL on the page:** <https://desktop.github.com>
