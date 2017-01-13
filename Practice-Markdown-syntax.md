@@ -18,3 +18,4 @@ Added a line break
 
 **Bold text**  
 _Italicized text_  
+**Inline link:**To download GitHub Desktop Client, go to [GitHub Desktop](https://desktop.github.com)
