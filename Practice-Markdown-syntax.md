@@ -22,11 +22,11 @@ _Italicized text_
 **Display clickable URL on the page:** <https://desktop.github.com>  
 ### Sample json response codeblock  
 '''  
-{
-    "surfreport": [
-        {
-            "beach": "Santa Cruz",
-            "monday": {
+    {
+        "surfreport":     [
+            {
+                "beach": "Santa Cruz",
+                "monday": {
                 "1pm": {
                     "tide": 5,
                     "wind": 15,
