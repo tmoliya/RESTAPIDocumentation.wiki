@@ -1,6 +1,7 @@
 # First level heading
 ## Second level heading
-### Third level heading
+### Third level heading  
+**Note** To add a line break and start a new line, add two or more spaces and press Enter. Save the page. If you directly click Preview, the line break does not get applied.
 
 1. Numbered list  
 Added a line break   
