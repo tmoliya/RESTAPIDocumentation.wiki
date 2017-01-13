@@ -15,5 +15,5 @@
 
 ***
 
-
-  
+**Bold text**  
+_Italicized text_  
