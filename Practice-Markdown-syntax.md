@@ -21,8 +21,7 @@ _Italicized text_
 **Inline link:** To download GitHub Desktop Client, go to [GitHub Desktop](https://desktop.github.com)  
 **Display clickable URL on the page:** <https://desktop.github.com>  
 ### Sample codeblock  
-json
-{
+`{
     "surfreport": [
         {
             "beach": "Santa Cruz",
@@ -51,5 +50,4 @@ json
             }
         }
     ]
-}
-```
+}`
